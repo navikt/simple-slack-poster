@@ -5,9 +5,9 @@ import org.jlleitschuh.gradle.ktlint.reporter.ReporterType
 val ktlintVersion = "1.8.0"
 
 plugins {
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
-    id("dev.detekt") version "2.0.0-alpha.6"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("dev.detekt") version "2.0.0-alpha.7"
     `java-library`
     `maven-publish`
 }
@@ -62,9 +62,9 @@ repositories {
 dependencies {
     implementation(kotlin("stdlib"))
     implementation("com.bazaarvoice.jackson:rison:2.9.10.2")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.22.3")
-    implementation("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.22.3")
-    implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.22.3")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
+    implementation("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.23.0")
+    implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.23.0")
     implementation("org.slf4j:slf4j-api:2.0.20")
 }
 
